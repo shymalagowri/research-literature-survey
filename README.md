@@ -192,7 +192,7 @@ through the free OpenAlex and Crossref APIs (Crossref includes Retraction Watch 
 | Report | Scope line records missing or rate-limited connectors; verification section shows preprint → journal changes; AI-use disclosure appendix. |
 | Gamma | Deck built only from the verified report; card count set from the plan; new Verification summary slide. |
 | Docs | README tree now lists `verify_references.py`; the talk deck (slide 4) tree lists `patent-search.md`. |
-| Repository | Moved to https://github.com/shymalagowri/research-literature-survey (previously `research-gap-finder`). |
+| Repository | Moved to https://github.com/shymalagowri/research-literature-survey . |
 
 ## License
 
