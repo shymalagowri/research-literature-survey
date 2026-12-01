@@ -1,6 +1,5 @@
 # research-literature-survey: a Claude Skill for literature surveys and research gap analysis
 
-*(formerly `research-gap-finder`; see “Changes in v1.1” below)*
 
 A Claude Skill that turns **one research topic** into a **review-ready research pack**:
 faceted literature survey tables, an Indian and foreign patent landscape,
